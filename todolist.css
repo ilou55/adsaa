@@ -1,0 +1,73 @@
+.todo-template {
+    display: none;
+}
+.plus-icon {
+    width: 18px;
+}
+.finish-icon {
+    width: 20px;
+}
+.heart-icon {
+    width: 20px;
+}
+.circle-icon {
+    width: 20px;
+}
+
+.container {
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+.left-header h1 {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-size: 25px;
+}
+.left-header .myday {
+    font-size: small;
+} 
+.right-header {
+    display: flex;
+    align-items: center;
+}
+body {
+    color: #444;
+}
+.new-task {
+    display: flex;
+    border-bottom: 1px solid rgb(215, 213, 213);
+    padding-top:20px ;
+}
+.new-task input{
+    border: none;
+    outline: none; 
+    width: 300px;
+}
+.todo-item {
+    display: flex;
+    border-bottom: 1px solid rgb(215, 213, 213);
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.todo-content {
+    flex: 1 10;
+    padding-left:10px;
+}
+.todo-item-icon {
+    display: flex;
+    align-items: center;
+}
+.todo-task {
+    font-size: 14px;
+}
+.todo-type {
+    font-size: 12px;
+    color: #696868;
+}
